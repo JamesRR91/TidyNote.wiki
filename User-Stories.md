@@ -9,7 +9,7 @@ As a User, I want to create an account so I can use the website.
 - [ ] A link/button appears in the navigation for Sign Up (only when not already logged in).
 - [ ] When clicking the link/button a modal appears for the sign-up form.
 - [ ] After filling out the form and clicking a Submit button an account is created.
-- [ ] The user is redirected to a user's dashboard (`/${user}/dashboard`).
+- [ ] The user is redirected to a user's dashboard.
 - [ ] The user can visually identify they’ve been logged in/signed up by having their username displayed in the navigation bar. 
 
 
@@ -23,7 +23,7 @@ As a User, I want to log in with my previously created account so I can use the 
 - [ ] A link/button appears in the navigation for login (only when not already logged in).
 - [ ] When clicking the link/button, a modal appears as a login form. 
 - [ ] After filling out the form with username and password and clicking a Login button the user is logged in.  
-- [ ] The user is redirected to the user's dashboard (`/${user}/dashboard`).
+- [ ] The user is redirected to the user's dashboard.
 - [ ] The user can visually identify they’ve been logged in by having their username displayed in the navigation bar. 
 
 
