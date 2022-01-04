@@ -40,3 +40,27 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 - [ ] When refreshing the page or traveling to other pages the user does not appear to be logged in.
 - [ ] The logged-out user can log in with a separate account without issue. 
 - [ ] The logged-out user gets redirected to the home page.
+
+# Notes
+### Note Functionality
+
+As a user of TidyNote, I want to be able to create a note as needed.
+
+**Acceptance Criteria**
+- [ ] There is a button that will save the note.
+- [ ] Needs a rich text editor to create  their note as they want to, particularly to bold and italicize as necessary to keep their notes tidy.
+- [ ] Keep your notes organized by usage of tags to delineate between needs, and can be used when you create the note, by default would be uncategorized.
+- [ ] Be able to edit and delete said notes as needed.
+
+### NoteBook Functionality
+
+As a user of TidyNote, I should be able to put these notes into Notebooks for easy organization
+
+**Acceptance Criteria**
+- [ ] When you create your account, you will be told to name your first NoteBook, to put your Notes in.
+- [ ] You will be able to create multiple NoteBooks for different purposes.
+- [ ] Deleting a NoteBook will delete all Notes inside, though you cannot delete your default Book.
+- [ ] Be able to edit the name of the NoteBook as needed, and move notes between books as needed (though not copy).
+
+
+
