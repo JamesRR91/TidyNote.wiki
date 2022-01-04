@@ -3,11 +3,11 @@
 
 **User Story**
 
-As a User, I want to create an account (`/signup`) so I can use the website. 
+As a User, I want to create an account so I can use the website. 
 
 **Acceptance Criteria**
 - [ ] A link/button appears in the navigation for Sign Up (only when not already logged in).
-- [ ] When clicking the link/button the user is redirected to a sign-up form (`/signup`).
+- [ ] When clicking the link/button a modal appears for the sign-up form.
 - [ ] After filling out the form and clicking a Submit button an account is created.
 - [ ] The user is redirected to a user's dashboard (`/${user}/dashboard`).
 - [ ] The user can visually identify they’ve been logged in/signed up by having their username displayed in the navigation bar. 
