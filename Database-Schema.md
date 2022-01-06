@@ -1,1 +1,1 @@
-TEXT
+https://dbdiagram.io/d/61ae6eb98c901501c0e35f1d
